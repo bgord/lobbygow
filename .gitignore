@@ -10,4 +10,4 @@ node_modules/
 output/
 reports/
 tmp/
-tsconfig.tsbuildinfo
+*.tsbuildinfo

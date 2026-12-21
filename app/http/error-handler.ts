@@ -1,5 +1,5 @@
 import * as bg from "@bgord/bun";
-import type hono from "hono";
+import type * as hono from "hono";
 
 type Dependencies = { Logger: bg.LoggerPort };
 

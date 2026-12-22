@@ -4,7 +4,6 @@
   "version": "2.0.0",
   "author": "Bartosz Gordon",
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
     "@types/bun": "1.5.0",
     "actions-up": "2.1.0",
     "fallow": "3.58.0",

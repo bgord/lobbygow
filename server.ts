@@ -10,7 +10,7 @@ export function createServer(di: Awaited<ReturnType<typeof bootstrap>>) {
   const CacheRepository = new bg.CacheRepositoryInMemoryAdapter({ type: "infinite" }, di.Adapters.System);
   const CacheResolver = new bg.CacheResolverReadThroughStrategy({ CacheRepository });
 
-  const redactor = new bg.RedactorMask(bg.RedactorMask.DEFAULT_KEYS);
+  const redactor = new bg.RedactorErrorStackHide();
 
   const server = new Hono<infra.Config>()
     .basePath("/api")

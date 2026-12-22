@@ -5,7 +5,7 @@
     "": {
       "name": "lobbygow",
       "dependencies": {
-        "@bgord/bun": "1.25.0",
+        "@bgord/bun": "1.25.1",
         "nodemailer": "10.6.7",
       },
       "devDependencies": {
@@ -19,7 +19,7 @@
     },
   },
   "packages": {
-    "@bgord/bun": ["@bgord/bun@1.25.0", "", { "dependencies": { "@bgord/tools": "1.8.0", "@hono/bun": "1.0.2", "hono": "5.0.3" }, "peerDependencies": { "better-auth": "1.7.31", "nodemailer": "10.6.7" }, "optionalPeers": ["better-auth", "nodemailer"] }, "sha512-LYZUjM7/GYueDrSWVNfYMgRxbPr/m14TwFPJv98vPsRanamtbajeta+3edDw2obLB4hSyNU1vPBoM4vOdPY4eA=="],
+    "@bgord/bun": ["@bgord/bun@1.25.1", "", { "dependencies": { "@bgord/tools": "1.8.0", "@hono/bun": "1.0.2", "hono": "5.0.3" }, "peerDependencies": { "better-auth": "1.7.31", "nodemailer": "10.6.7" }, "optionalPeers": ["better-auth", "nodemailer"] }, "sha512-YzpEjYJW39pU/xQs+ItLp9aDPMb+4GFlazaXu9v3mKJQpA/NOoc3JyLSZaSozXx9HlPSrxMlO5C/uJ52IsjTvA=="],
 
     "@bgord/tools": ["@bgord/tools@1.8.0", "", { "dependencies": { "valibot": "1.6.0" } }, "sha512-x6/XSKle8d9D84iRmNKv+2Klv2g5xGnXHAekmVlVGn7ts5XcmKz/f61xQzz6Be8YU4DFkgDtM8o06vAa9qsL7A=="],
 

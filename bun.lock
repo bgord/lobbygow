@@ -5,7 +5,7 @@
     "": {
       "name": "lobbygow",
       "dependencies": {
-        "@bgord/bun": "1.24.31",
+        "@bgord/bun": "1.25.0",
         "nodemailer": "10.6.7",
       },
       "devDependencies": {
@@ -19,9 +19,9 @@
     },
   },
   "packages": {
-    "@bgord/bun": ["@bgord/bun@1.24.31", "", { "dependencies": { "@bgord/tools": "1.7.1", "@hono/bun": "1.0.1", "hono": "4.13.18" }, "peerDependencies": { "better-auth": "1.7.18", "nodemailer": "10.5.0" }, "optionalPeers": ["better-auth", "nodemailer"] }, "sha512-e/DT+QVmgjgGeR68gnl+AcDW4jGu1s5VS7woSN9h/hox9vLQSBqEOyU/VbBw1ZvOpe+IAsAEhBs7+NEifU3NoQ=="],
+    "@bgord/bun": ["@bgord/bun@1.25.0", "", { "dependencies": { "@bgord/tools": "1.8.0", "@hono/bun": "1.0.2", "hono": "5.0.3" }, "peerDependencies": { "better-auth": "1.7.31", "nodemailer": "10.6.7" }, "optionalPeers": ["better-auth", "nodemailer"] }, "sha512-LYZUjM7/GYueDrSWVNfYMgRxbPr/m14TwFPJv98vPsRanamtbajeta+3edDw2obLB4hSyNU1vPBoM4vOdPY4eA=="],
 
-    "@bgord/tools": ["@bgord/tools@1.7.1", "", { "dependencies": { "valibot": "1.5.0" } }, "sha512-p/zvtIG3/dUPT4C5GEVGEhoSgL2lBGEC4OhBsJXDzYX9z8NFuj0DpUvWlfewOO+Xzu9R15aXl0tYGthZBgLEIw=="],
+    "@bgord/tools": ["@bgord/tools@1.8.0", "", { "dependencies": { "valibot": "1.6.0" } }, "sha512-x6/XSKle8d9D84iRmNKv+2Klv2g5xGnXHAekmVlVGn7ts5XcmKz/f61xQzz6Be8YU4DFkgDtM8o06vAa9qsL7A=="],
 
     "@fallow-cli/darwin-arm64": ["@fallow-cli/darwin-arm64@3.58.0", "", { "os": "darwin", "cpu": "arm64" }, "sha512-a4HKoPGBUKqrLRLeUUR7SErPDVk01V7FMobn/q4MMEZ262p2t3PBkXKHb2gFWxBs0T5Y0emUvLBhep3rR0xXEA=="],
 
@@ -39,7 +39,7 @@
 
     "@fallow-cli/win32-x64-msvc": ["@fallow-cli/win32-x64-msvc@3.58.0", "", { "os": "win32", "cpu": "x64" }, "sha512-64mR7/+5R+wwhBj8ddVvIBXGFzXvH8bY558YxW1eVF1ISRLiqqBbkdw4oCJMpwYi0b+HaN9hBGoUHKLSxCKanA=="],
 
-    "@hono/bun": ["@hono/bun@1.0.1", "", { "peerDependencies": { "hono": ">=4.13.9 || ^5.0.0-0" } }, "sha512-74m9j/JY6sPhjOnZZSSPFDRWWRVqO8jI7cDTrcjXP+qnlCMOu0BCLnjq31LrKsWGWW7SsRWDzqrf9vDfnwtStA=="],
+    "@hono/bun": ["@hono/bun@1.0.2", "", { "peerDependencies": { "hono": ">=4.13.9 || ^5.0.0-0" } }, "sha512-wV4w6qoFTao3I9OJlETl3m7mWAcNNjfmuR7COdjVMBx9hxPlkys6nth2tdPealOiIbUOVV3VG+Xi1JZa2KkUlg=="],
 
     "@types/bun": ["@types/bun@1.5.0", "", { "dependencies": { "bun-types": "1.5.0" } }, "sha512-0M9ZFP/obsQnRCvch2JAtu4i4NOCs3Joij6C/vIeAnAql2Af90NZbgrFIOY/5KCZPQ0ModYyEfF6iCD95zsawQ=="],
 
@@ -97,7 +97,7 @@
 
     "fallow-type-aware": ["fallow-type-aware@3.58.0", "", { "dependencies": { "typescript": "7.0.2" }, "peerDependencies": { "tsrs": "*" }, "optionalPeers": ["tsrs"], "bin": { "fallow-type-aware": "fallow-type-aware.mjs" } }, "sha512-6yO7eDxHcvsBsaDcQic3wTuVLgx9UCFGCjPzqXVTkkCIuXc7UKVxLwTgbzQxioabLTbmXLluz/k2W6n2Qt6aTQ=="],
 
-    "hono": ["hono@4.13.18", "", {}, "sha512-H9q/E1XizaWstJxUW881dmLxEj+t/TrGGnyxINkm4+sK0qUwsMtFdo2BWI9Vs3cIS19MU6b6iCijoUoEf4f3DA=="],
+    "hono": ["hono@5.0.3", "", {}, "sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw=="],
 
     "lefthook": ["lefthook@2.3.3", "", { "optionalDependencies": { "lefthook-android-arm64": "2.3.3", "lefthook-darwin-arm64": "2.3.3", "lefthook-darwin-x64": "2.3.3", "lefthook-freebsd-arm64": "2.3.3", "lefthook-freebsd-x64": "2.3.3", "lefthook-linux-arm64": "2.3.3", "lefthook-linux-x64": "2.3.3", "lefthook-openbsd-arm64": "2.3.3", "lefthook-openbsd-x64": "2.3.3", "lefthook-windows-arm64": "2.3.3", "lefthook-windows-x64": "2.3.3" }, "hasInstallScript": true, "bin": { "lefthook": "bin/index.js" } }, "sha512-nUhgDucuyHyaPsDyVDnRsb5RUBIkP1MobSYUU1dDxwyPFj9vEMXOfX7tgja/1Tf7fk+S19HGQP7G8Qt/aQ0+IQ=="],
 
@@ -131,7 +131,7 @@
 
     "undici-types": ["undici-types@8.9.0", "", {}, "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="],
 
-    "valibot": ["valibot@1.5.0", "", { "peerDependencies": { "typescript": ">=5" }, "optionalPeers": ["typescript"] }, "sha512-nil6AkP2TChWL43Z5uJ6GTxX01CUA+g8LWUM+N/rB9NBbkUMaUsi9PUNzlUPgoKASgmx9f7eGOYpJ04/fSa6FQ=="],
+    "valibot": ["valibot@1.6.0", "", { "peerDependencies": { "typescript": ">=5" }, "optionalPeers": ["typescript"] }, "sha512-r8Cpu38zehdfONp8KbtWDDAFR3S3sklmSm0hAn61yC5WUKJvMr4LTds+c3kQqkjw4bKliHlo29doqZk0mbiTXQ=="],
 
     "yaml": ["yaml@2.9.1", "", { "bin": { "yaml": "bin.mjs" } }, "sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw=="],
 

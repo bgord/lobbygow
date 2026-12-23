@@ -53,19 +53,16 @@ export function createPrerequisites(
     ),
   });
 
+  const DiskSpace = new bg.PrerequisiteVerifierSpaceAdapter({ minimum: tools.Size.fromMB(512) }, deps);
+  const Memory = new bg.PrerequisiteVerifierMemoryAdapter({ maximum: tools.Size.fromMB(300) });
+  const Ram = new bg.PrerequisiteVerifierRamAdapter({ minimum: tools.Size.fromMB(128) });
+
   return {
     healthcheck: [
       new bg.Prerequisite("port", new bg.PrerequisiteVerifierPortAdapter({ port: Env.PORT })),
       new bg.Prerequisite("timezone", new bg.PrerequisiteVerifierTimezoneUtcAdapter()),
-      new bg.Prerequisite("ram", new bg.PrerequisiteVerifierRamAdapter({ minimum: tools.Size.fromMB(128) }), {
-        enabled: production,
-        decorators: [withRetry],
-      }),
-      new bg.Prerequisite(
-        "disk-space",
-        new bg.PrerequisiteVerifierSpaceAdapter({ minimum: tools.Size.fromMB(512) }, deps),
-        { decorators: [withRetry] },
-      ),
+      new bg.Prerequisite("ram", Ram, { enabled: production, decorators: [withRetry] }),
+      new bg.Prerequisite("disk-space", DiskSpace, { decorators: [withRetry] }),
       new bg.Prerequisite(
         "bun",
         new bg.PrerequisiteVerifierBunAdapter({
@@ -73,11 +70,7 @@ export function createPrerequisites(
           current: Bun.version,
         }),
       ),
-      new bg.Prerequisite(
-        "memory-consumption",
-        new bg.PrerequisiteVerifierMemoryAdapter({ maximum: tools.Size.fromMB(300) }),
-        { decorators: [withRetry, withTimeout] },
-      ),
+      new bg.Prerequisite("memory-consumption", Memory, { decorators: [withRetry, withTimeout] }),
       new bg.Prerequisite("mailer", new bg.PrerequisiteVerifierMailerAdapter(deps), {
         enabled: production,
         decorators: [
@@ -148,17 +141,9 @@ export function createPrerequisites(
       ),
     ],
     readiness: [
-      new bg.Prerequisite(
-        "disk-space",
-        new bg.PrerequisiteVerifierSpaceAdapter({ minimum: tools.Size.fromMB(512) }, deps),
-      ),
-      new bg.Prerequisite(
-        "memory-consumption",
-        new bg.PrerequisiteVerifierMemoryAdapter({ maximum: tools.Size.fromMB(300) }),
-      ),
-      new bg.Prerequisite("ram", new bg.PrerequisiteVerifierRamAdapter({ minimum: tools.Size.fromMB(128) }), {
-        enabled: production,
-      }),
+      new bg.Prerequisite("disk-space", DiskSpace),
+      new bg.Prerequisite("memory-consumption", Memory),
+      new bg.Prerequisite("ram", Ram, { enabled: production }),
     ],
     runtime: [
       new bg.Prerequisite(

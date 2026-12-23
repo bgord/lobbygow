@@ -6,7 +6,6 @@ import type { bootstrap } from "+infra/bootstrap";
 import * as App from "./app";
 
 export function createServer(di: Awaited<ReturnType<typeof bootstrap>>) {
-  const HashContent = new bg.HashContentSha256Strategy();
   const CacheRepository = new bg.CacheRepositoryInMemoryAdapter({ type: "infinite" }, di.Adapters.System);
   const CacheResolver = new bg.CacheResolverReadThroughStrategy({ CacheRepository });
 
@@ -17,7 +16,7 @@ export function createServer(di: Awaited<ReturnType<typeof bootstrap>>) {
     .use(
       ...bg.SetupHono.essentials(
         { csrf: { origin: [] }, I18n: { languages, strategies: [] } },
-        { ...di.Adapters.System, ...di.Tools, HashContent, CacheResolver },
+        { ...di.Adapters.System, ...di.Tools, CacheResolver },
       ),
     )
     .use(di.Tools.ShieldSecurity.handle());
@@ -46,7 +45,6 @@ export function createServer(di: Awaited<ReturnType<typeof bootstrap>>) {
         ...di.Tools,
         LoggerStatsProvider: di.Adapters.System.Logger,
         RuntimeStatsProvider: new bg.RuntimeStatsProviderSystemAdapter(di.Adapters.System),
-        JobQueueStatsProvider: di.Tools.JobQueueStatsProvider,
       },
     ).handle(),
   );

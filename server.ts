@@ -2,10 +2,10 @@ import * as bg from "@bgord/bun";
 import { Hono } from "hono";
 import type * as infra from "+infra";
 import { languages } from "+languages";
-import type { bootstrap } from "+infra/bootstrap";
+import type { BootstrapType } from "+infra/bootstrap";
 import * as App from "./app";
 
-export function createServer(di: Awaited<ReturnType<typeof bootstrap>>) {
+export function createServer(di: BootstrapType) {
   const CacheRepository = new bg.CacheRepositoryInMemoryAdapter({ type: "infinite" }, di.Adapters.System);
   const CacheResolver = new bg.CacheResolverReadThroughStrategy({ CacheRepository });
 

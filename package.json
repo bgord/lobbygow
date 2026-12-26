@@ -12,8 +12,8 @@
     "typescript": "7.1.2"
   },
   "dependencies": {
-    "@bgord/bun": "1.26.0",
-    "nodemailer": "10.6.7"
+    "@bgord/bun": "1.26.1",
+    "nodemailer": "11.1.0"
   },
   "devEngines": {
     "runtime": {

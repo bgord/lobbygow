@@ -18,10 +18,6 @@ step_start "Build directory create"
 mkdir -p $OUTPUT_DIRECTORY
 step_end "Build directory create"
 
-step_start "Packages install"
-bun install --production --no-save --exact
-step_end "Packages install"
-
 step_start "Infra directory create"
 mkdir -p "$OUTPUT_DIRECTORY/infra"
 step_end "Infra directory create"

@@ -12,7 +12,7 @@
     "typescript": "7.1.2"
   },
   "dependencies": {
-    "@bgord/bun": "1.26.1",
+    "@bgord/bun": "1.26.2",
     "nodemailer": "11.1.0"
   },
   "devEngines": {
